@@ -1,0 +1,14 @@
+import { Component, signal } from '@angular/core';
+// import { RouterOutlet } from '@angular/router';
+
+@Component({ //decorator ของคอมโพเนนต์หลักของแอปพลิเคชัน Angular โดยใช้ @Component เพื่อบอกว่า class นี้เป็นคอมโพเนนต์และกำหนดค่าต่างๆ ของคอมโพเนนต์
+  imports: [],
+  selector: 'app-root', //ส่วนกำหนดชื่อของคอมโพเนนต์หลักของแอปพลิเคชัน Angular โดยใช้ selector เป็น 'app-root' ซึ่งจะถูกใช้ในไฟล์ index.html เพื่อแสดงผลคอมโพเนนต์หลักนี้
+  styleUrl: './app.css', //ส่วนกำหนดสไตล์ของคอมโพเนนต์หลักของแอปพลิเคชัน Angular โดยใช้ไฟล์ CSS ที่กำหนดไว้ใน styleUrl
+  templateUrl: './app.html', //ส่วนแสดงผลของคอมโพเนนต์หลักของแอปพลิเคชัน Angular โดยใช้ไฟล์ HTML ที่กำหนดไว้ใน templateUrl
+})
+export class App {
+  // protected readonly title = signal('projectFe');
+  name = "projectFe";
+  age = 25;
+}
