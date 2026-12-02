@@ -37,3 +37,14 @@ C:\Users\Hutch\source\repos\hutchz72\Group-Order-Receipt-Splitter\ProjectBe\Proj
 C:\Users\Hutch\source\repos\hutchz72\Group-Order-Receipt-Splitter\ProjectBe\ProjectBE\obj\Debug\net10.0\ProjectBE.pdb
 C:\Users\Hutch\source\repos\hutchz72\Group-Order-Receipt-Splitter\ProjectBe\ProjectBE\obj\Debug\net10.0\ProjectBE.genruntimeconfig.cache
 C:\Users\Hutch\source\repos\hutchz72\Group-Order-Receipt-Splitter\ProjectBe\ProjectBE\obj\Debug\net10.0\ref\ProjectBE.dll
+C:\Users\Hutch\source\repos\hutchz72\Group-Order-Receipt-Splitter\ProjectBe\ProjectBE\bin\Debug\net10.0\BCrypt-Net-Next.dll
+C:\Users\Hutch\source\repos\hutchz72\Group-Order-Receipt-Splitter\ProjectBe\ProjectBE\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\Hutch\source\repos\hutchz72\Group-Order-Receipt-Splitter\ProjectBe\ProjectBE\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+C:\Users\Hutch\source\repos\hutchz72\Group-Order-Receipt-Splitter\ProjectBe\ProjectBE\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Hutch\source\repos\hutchz72\Group-Order-Receipt-Splitter\ProjectBe\ProjectBE\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Hutch\source\repos\hutchz72\Group-Order-Receipt-Splitter\ProjectBe\ProjectBE\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Hutch\source\repos\hutchz72\Group-Order-Receipt-Splitter\ProjectBe\ProjectBE\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Hutch\source\repos\hutchz72\Group-Order-Receipt-Splitter\ProjectBe\ProjectBE\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Hutch\source\repos\hutchz72\Group-Order-Receipt-Splitter\ProjectBe\ProjectBE\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Hutch\source\repos\hutchz72\Group-Order-Receipt-Splitter\ProjectBe\ProjectBE\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Hutch\source\repos\hutchz72\Group-Order-Receipt-Splitter\ProjectBe\ProjectBE\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
