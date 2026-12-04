@@ -47,7 +47,15 @@ public class AuthController : ControllerBase
             PasswordHash = BCrypt.Net.BCrypt.HashPassword(userDto.Password)
         };
         _db.Users.Add(user);
-        await _db.SaveChangesAsync();
+        try
+        {
+            await _db.SaveChangesAsync();
+        }
+        catch (DbUpdateException ex)
+        {
+            var rootMessage = ex.InnerException?.InnerException?.Message ?? ex.InnerException?.Message ?? ex.Message;
+            return StatusCode(500, new { error = rootMessage }); // ใช้เช็กชั่วคราวตอนพัฒนา
+        }
         return Ok(new { user.Id, user.Username });
     }
 

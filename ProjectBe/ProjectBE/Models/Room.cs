@@ -12,7 +12,7 @@ public class Room
     [Column("room_code")]
     public string RoomCode { get; set; } = string.Empty;
     [Column("status")]
-    public RoomStatus Status { get; set; }
+    public RoomStatus Status { get; set;  }
     [Column("created_at")]
     public DateTime CreatedAt { get; set; }
     public User User { get; set; } = null!;
@@ -22,10 +22,9 @@ public class Room
 
     public enum RoomStatus
     {
-        selectingOrder,
-        paymentOrder,
-        closedOrder
-
+        selecting_order,
+        payment_order,
+        closed_order
     }
 
 }
