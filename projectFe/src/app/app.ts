@@ -1,6 +1,6 @@
 import { Component, signal, inject } from '@angular/core';
 // import { RouterOutlet } from '@angular/router';
-import { Product, ProductService } from '../products/product.service.js'
+import { Product, ProductService } from './core/product.service.js'
 
 @Component({ //decorator ของคอมโพเนนต์หลักของแอปพลิเคชัน Angular โดยใช้ @Component เพื่อบอกว่า class นี้เป็นคอมโพเนนต์และกำหนดค่าต่างๆ ของคอมโพเนนต์
   imports: [],
